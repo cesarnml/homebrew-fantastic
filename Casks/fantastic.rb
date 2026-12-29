@@ -1,6 +1,6 @@
 cask "fantastic" do
-  version "1.0.2"
-  sha256 "2c3a7adca11239837364785d147d720f2d6feeaf3c7ea5f6e928e56bf2e77f31"
+  version "1.1.0"
+  sha256 "ae49b566287e32456f155615eedeb9a956657e2ecc8f772e1ac1fba948200f71"
 
   url "https://github.com/cesarnml/fantastic/releases/download/v#{version}/Fantastic.dmg"
   name "Fantastic"
